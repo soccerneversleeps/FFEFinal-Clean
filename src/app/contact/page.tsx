@@ -244,7 +244,7 @@ export default function ContactPage() {
                 <Phone className="h-6 w-6 text-orange flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="font-semibold">Phone</h3>
-                  <p className="text-gray-400">Office: (661) 751-5010</p>
+                  <p className="text-gray-400">Office: <a href="tel:+16618994700" className="hover:text-white transition-colors">661-899-4700</a></p>
                 </div>
               </div>
               

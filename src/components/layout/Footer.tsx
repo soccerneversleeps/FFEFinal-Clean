@@ -82,8 +82,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center justify-center">
                 <Phone className="text-blue mr-2 flex-shrink-0" size={18} />
-                <a href="tel:+16617515010" className="text-gray-400 hover:text-white transition-colors">
-                  (661) 751-5010
+                <a href="tel:+16618994700" className="text-gray-400 hover:text-white transition-colors">
+                  661-899-4700
                 </a>
               </div>
               <div className="flex items-center justify-center">

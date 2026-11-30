@@ -44,7 +44,7 @@ export default function PrivacyPolicyPage() {
               <ul className="list-disc pl-6 space-y-2">
                 <li>Reply STOP to any message to unsubscribe</li>
                 <li>Reply HELP for assistance</li>
-                <li>Call 661-751-5010 with questions</li>
+                <li>Call 661-899-4700 with questions</li>
               </ul>
               <p className="mt-4">
                 Message and data rates may apply based on your mobile carrier.
@@ -55,7 +55,7 @@ export default function PrivacyPolicyPage() {
               <h2 className="text-2xl font-bold text-white mb-4">Contact Information</h2>
               <div className="space-y-2">
                 <p><strong>Family First Energy</strong></p>
-                <p>Phone: 661-751-5010</p>
+                <p>Phone: 661-899-4700</p>
                 <p>Email: memo@familyfirstenergy.com</p>
               </div>
             </section>
